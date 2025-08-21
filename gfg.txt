@@ -1,0 +1,3 @@
+This is the first line for testing word count.
+Here is the second line with a few extra words.
+Finally, this is the third line to complete the test.
