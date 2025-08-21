@@ -40,3 +40,4 @@ for i in range(0, len(words)):
 print("Most repeated word: " + frequent_word)
 print("Frequency: " + str(frequency))
 file.close()
+#this is my first commit
